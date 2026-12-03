@@ -167,6 +167,14 @@ See [Logging](../35_Logging/Logging.md).
 The installed test suite contains LUnit test classes that test that a process meets the framework requirements: `Base Test`, `Process Test`, `View Test`, `Application Test` and `Error Handler Interface Test`, with mock error and log handlers.
 See [Testing](../60_Testing/Testing.md).
 
+**API VIs can be unit tested without launching the process.**
+Call the API VI on a process that was never launched: drop the class constant on the test diagram.
+On such an object, `Get Lifecycle State.vi` reports `Handle Message`, so the VI runs its `Handle Message` case directly on that copy of the class data.
+That path, and the API VIs it calls, can then be probed and tested in a plain LUnit test.
+
+- Nothing runs the process loop: messages, requests and broadcasts are not handled. Test the API VI's own `Handle Message` path.
+- Class data changes stay on the wire, as in any by-value class. Chain the `Process Out` wire from one call to the next.
+
 ## Reading Triarc Code
 
 VIs are binary files. The labview-mcp tools or a similar LabVIEW integration can export a VI as AIXML (a text form of the diagram).
