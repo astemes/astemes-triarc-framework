@@ -81,6 +81,7 @@ Right-click a process class and select **Generate API VI...** to create one. See
 - An error in the handling is returned to the caller as error 9515.
 - A request to a process that is not running gives error 9506, and a process that stops during a request gives error 9502.
 - Make the timeout longer than the worst-case handling time. A timeout of `-1` waits forever, so avoid it for hardware.
+- **An API VI that uses `Request Message.vi` must be reentrant** (preallocated or shared clone). The same VI runs twice at once: in `Send Message` mode in the caller, blocked in `Request Message.vi`, and in `Handle Message` mode in the receiver's `Handle Messages.vi`. If it is non-reentrant, the receiver's call waits for the caller's call to finish, so the request deadlocks until it times out, or forever with `-1`. Nothing is logged, because the handler never starts. Always check this when reviewing or creating a request API VI.
 
 See [Requests](../29_Requests/Requests.md).
 
