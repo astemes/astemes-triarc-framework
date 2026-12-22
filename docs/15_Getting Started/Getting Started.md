@@ -32,6 +32,8 @@ Right-click the process class in the project window and select:
 - **Generate Getter...** to create a VI that reads a field of the private class data through a request.
 - **Generate Setter...** to create a VI that writes a field of the private class data through a message.
 
+Scripts and AI agents can create getters and setters without a dialog, see the [Agent Guide](../95_Agent%20Guide/Agent%20Guide.md#generate-getters-and-setters).
+
 The generated VIs use the dual-mode pattern described in [Handling Messages](../26_Handling%20Messages/Handling%20Messages.md#api-vis):
 called from outside the process they send a message, and called from inside the process loop they do the work.
 

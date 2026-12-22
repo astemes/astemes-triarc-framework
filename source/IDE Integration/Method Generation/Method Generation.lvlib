@@ -5,6 +5,11 @@
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Property Name="NI.SortType" Type="Int">3</Property>
+	<Item Name="Private" Type="Folder">
+		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+		<Item Name="Run Accessor Generator.vi" Type="VI" URL="../Private/Run Accessor Generator.vi"/>
+		<Item Name="Verify Class Attribute.vi" Type="VI" URL="../Private/Verify Class Attribute.vi"/>
+	</Item>
 	<Item Name="Support.lvlib" Type="Library" URL="../Support/Support.lvlib">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
 	</Item>
@@ -20,4 +25,5 @@
 	<Item Name="New Getter Dialog.lvclass" Type="LVClass" URL="../New Getter Dialog/New Getter Dialog.lvclass"/>
 	<Item Name="New Setter Dialog.lvclass" Type="LVClass" URL="../New Setter Dialog/New Setter Dialog.lvclass"/>
 	<Item Name="New API VI Dialog.lvclass" Type="LVClass" URL="../New API VI Dialog/New API VI Dialog.lvclass"/>
+	<Item Name="Generate Accessors.vi" Type="VI" URL="../Generate Accessors.vi"/>
 </Library>

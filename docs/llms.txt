@@ -6,7 +6,7 @@ Agents reading or changing code built on Triarc should start with the Agent Guid
 
 ## Agent guide
 
-- [Agent Guide](https://astemes.github.io/astemes-triarc-framework/95_Agent%20Guide/Agent%20Guide/): Rules, facts, error codes and review pitfalls for agents, in one page
+- [Agent Guide](https://astemes.github.io/astemes-triarc-framework/95_Agent%20Guide/Agent%20Guide/): Rules, facts, error codes, the getter and setter generator and review pitfalls for agents, in one page
 
 ## Documentation
 

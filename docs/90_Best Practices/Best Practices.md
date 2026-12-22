@@ -47,6 +47,7 @@ Use API VIs instead, and let the process change its own state when it handles th
 
 Wrap every message in an API VI that hard codes the message string and has typed inputs and outputs.
 Use the tools in the right-click menu of the process class, **Generate API VI...**, **Generate Getter...** and **Generate Setter...**, to create them.
+Scripts and AI agents create getters and setters with [`Generate Accessors.vi`](../95_Agent%20Guide/Agent%20Guide.md#generate-getters-and-setters).
 When you rename a message, rename both the string in the API VI and the case in `Handle Messages.vi`.
 
 ## Always respond to requests

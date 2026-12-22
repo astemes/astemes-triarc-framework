@@ -43,6 +43,16 @@ Related repositories: [Triarc Debugger](https://github.com/Astemes/astemes-triar
 - The generator can't copy `View.vi` itself: the VI is reserved while the generator runs, and saving a copy gives error 1507.
 - Each template has its own source entry in the `TF` build specification in `TF.lvproj`.
 
+## Getter and Setter Generators
+
+`source/IDE Integration/Method Generation/` holds the generators behind **Generate Getter...** and **Generate Setter...**.
+
+- **Use `Generate Accessors.vi` to add a getter or setter to a process class**, also in tests and examples. It needs no dialog. The Agent Guide describes its inputs. Run it in LabVIEW 2020, because it saves the class.
+- It runs `Generate Getter VI.vi` and `Generate Setter VI.vi` by path, `<Accessor> Generator\Generate <Accessor> VI.vi`, relative to its own folder. Rename them together. Keep the control names `class path`, `Attribute Name` and `Highlight changes?`, which it sets by name.
+- With `Highlight changes?` FALSE the generators save `Handle Messages.vi`. With TRUE they open it for the user instead.
+- The attribute control is copied after the new VI has become a class member. A private type definition of the class can't be used by a VI outside it.
+- To test a change, generate accessors for an enum, an array of enum, a cluster, a class and a private type definition, and check that the new VIs and `Handle Messages.vi` are executable.
+
 ## Testing
 
 - CI runs LUnit on the `tests` folder.
