@@ -7,4 +7,5 @@
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Item Name="Handle Messages_Template.vit" Type="VI" URL="../Handle Messages_Template.vit"/>
+	<Item Name="View_Template.vit" Type="VI" URL="../View_Template.vit"/>
 </Library>

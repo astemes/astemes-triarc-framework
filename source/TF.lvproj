@@ -1429,6 +1429,9 @@
 				<Property Name="Source[41].itemID" Type="Ref">/My Computer/Support</Property>
 				<Property Name="Source[41].sourceInclusion" Type="Str">Include</Property>
 				<Property Name="Source[41].type" Type="Str">Container</Property>
+				<Property Name="Source[42].destinationIndex" Type="Int">7</Property>
+				<Property Name="Source[42].itemID" Type="Ref">/My Computer/IDE Integration/Process Generation/Process Generation.lvlib/Support.lvlib/View_Template.vit</Property>
+				<Property Name="Source[42].type" Type="Str">VI</Property>
 				<Property Name="Source[5].destinationIndex" Type="Int">8</Property>
 				<Property Name="Source[5].itemID" Type="Ref">/My Computer/IDE Integration/Menu/Tools Menu/Generate TF Process.vi</Property>
 				<Property Name="Source[5].newName" Type="Str">New Triarc Process.vi</Property>
@@ -1451,7 +1454,7 @@
 				<Property Name="Source[9].itemID" Type="Ref">/My Computer/IDE Integration/Method Generation/Method Generation.lvlib</Property>
 				<Property Name="Source[9].Library.allowMissingMembers" Type="Bool">true</Property>
 				<Property Name="Source[9].type" Type="Str">Library</Property>
-				<Property Name="SourceCount" Type="Int">42</Property>
+				<Property Name="SourceCount" Type="Int">43</Property>
 			</Item>
 		</Item>
 	</Item>

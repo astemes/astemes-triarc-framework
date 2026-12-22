@@ -145,6 +145,7 @@ See [Helper Loops](../40_Helper%20Loops/Helper%20Loops.md) and [Async Handler](.
 ## Views
 
 - `View.vi` must set its own VI reference at start (`Set View VI Reference.vi`) and must stop when `Stop` is broadcast. The test suite asserts both.
+- **Tools » Triarc » New Triarc Process** adds a working `View.vi` override to a class whose parent is `View` or a class that inherits from it. Extend that VI instead of writing a new one.
 - A `Panel Close?` filter usually calls `Hide Panel.vi` and discards the close.
 - A view sends to its process by calling API VIs. The process reaches the view through broadcasts.
 

@@ -35,6 +35,14 @@ Related repositories: [Triarc Debugger](https://github.com/Astemes/astemes-triar
   - Pages are served with directory URLs, so `docs/22_Process/Process.md` is served at `/22_Process/Process/`. `docs/llms.txt` links to these URLs; update it when a page is added or renamed.
 - Don't commit unless asked. The default branch is `main`.
 
+## Process Generator Templates
+
+`source/IDE Integration/Process Generation/Support/` holds the VIs that **New Triarc Process** copies into a new class.
+
+- `View_Template.vit` is a copy of `source/Framework/View/Protected/View.vi`. **Update the template when `View.vi` changes**, or new views get the old diagram.
+- The generator can't copy `View.vi` itself: the VI is reserved while the generator runs, and saving a copy gives error 1507.
+- Each template has its own source entry in the `TF` build specification in `TF.lvproj`.
+
 ## Testing
 
 - CI runs LUnit on the `tests` folder.

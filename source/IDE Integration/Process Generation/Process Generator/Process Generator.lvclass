@@ -33,6 +33,14 @@
 			<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
 			<Property Name="NI.ClassItem.State" Type="Int">1342710272</Property>
 		</Item>
+		<Item Name="Add Protected Method to Class.vi" Type="VI" URL="../Private/Add Protected Method to Class.vi">
+			<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+			<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+			<Property Name="NI.ClassItem.IsStaticMethod" Type="Bool">true</Property>
+			<Property Name="NI.ClassItem.MethodScope" Type="UInt">2</Property>
+			<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+			<Property Name="NI.ClassItem.State" Type="Int">1107821075</Property>
+		</Item>
 		<Item Name="Generate Library Icon.vi" Type="VI" URL="../Private/Generate Library Icon.vi">
 			<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!'U!!!!$!!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!"!!!!"B!=!!)!!!!5!!!#URJ9H*B=HEA4X6U!&amp;2!=!!?!!!U'&amp;"S&lt;W.F=X-A2W6O:8*B&gt;'FP&lt;CZM&gt;GRJ9BF1=G^D:8.T)%&gt;F&lt;G6S982P=CZM&gt;G.M98.T!!!65(*P9W6T=S"(:7ZF=G&amp;U&lt;X)A4X6U!#"!5!!$!!!!!1!#%W6S=G^S)'FO)#BO&lt;S"F=H*P=CE!&amp;E!Q`````QR0&gt;G6S&lt;'&amp;Z)&amp;2F?(1!!"2!=!!)!!!!5!!!"URJ9H*B=HE!6%"Q!"Y!!$195(*P9W6T=S"(:7ZF=G&amp;U;7^O,GRW&lt;'FC'6"S&lt;W.F=X-A2W6O:8*B&gt;'^S,GRW9WRB=X-!!"21=G^D:8.T)%&gt;F&lt;G6S982P=C"*&lt;A!!91$Q!!Q!!Q!%!!5!"A!%!!1!"!!%!!=!#!!*!!I$!!"Y!!!.#!!!!!!!!!5+!!!.#Q!!!!!!!!!!!!!!!!!!!!!!!!I!!!)1!!!!!A!!!"!!!!U!!!!-!!!!!!!!!!!!!!%!#Q!!!!!</Property>
 			<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
@@ -115,6 +123,15 @@
 		<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
 		<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
 		<Property Name="NI.ClassItem.State" Type="Int">1115685392</Property>
+	</Item>
+	<Item Name="Create View Method.vi" Type="VI" URL="../Private/Create View Method.vi">
+		<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!&amp;S!!!!#1!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!"!!!!&amp;2!=!!?!!!U'&amp;"S&lt;W.F=X-A2W6O:8*B&gt;'FP&lt;CZM&gt;GRJ9BF1=G^D:8.T)%&gt;F&lt;G6S982P=CZM&gt;G.M98.T!!!65(*P9W6T=S"(:7ZF=G&amp;U&lt;X)A&lt;X6U!#"!5!!$!!!!!1!#%W6S=G^S)'FO)#BO&lt;S"F=H*P=CE!6%"Q!"Y!!$195(*P9W6T=S"(:7ZF=G&amp;U;7^O,GRW&lt;'FC'6"S&lt;W.F=X-A2W6O:8*B&gt;'^S,GRW9WRB=X-!!"21=G^D:8.T)%&gt;F&lt;G6S982P=C"J&lt;A!!91$Q!!Q!!Q!%!!1!"1!%!!1!"!!%!!9!"!!%!!=$!!"Y!!!*!!!!!!!!!!!!!!!.#Q!!!!!!!!!!!!!!!!!!!!!!!!A!!!!!!!!!!!!!!"!!!!U!!!!-!!!!!!!!!!!!!!%!#!!!!!!</Property>
+		<Property Name="NI.ClassItem.ExecutionSystem" Type="Int">-1</Property>
+		<Property Name="NI.ClassItem.Flags" Type="Int">0</Property>
+		<Property Name="NI.ClassItem.IsStaticMethod" Type="Bool">true</Property>
+		<Property Name="NI.ClassItem.MethodScope" Type="UInt">1</Property>
+		<Property Name="NI.ClassItem.Priority" Type="Int">1</Property>
+		<Property Name="NI.ClassItem.State" Type="Int">1107821075</Property>
 	</Item>
 	<Item Name="Generate Process.vi" Type="VI" URL="../Generate Process.vi">
 		<Property Name="NI.ClassItem.ConnectorPane" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!&amp;S!!!!#1!-1#%'=X2B&gt;(6T!!!,1!-!"'.P:'5!!""!-0````]'=W^V=G.F!!!71&amp;!!!Q!!!!%!!AFF=H*P=C"P&gt;81!"!!!!&amp;2!=!!?!!!U'&amp;"S&lt;W.F=X-A2W6O:8*B&gt;'FP&lt;CZM&gt;GRJ9BF1=G^D:8.T)%&gt;F&lt;G6S982P=CZM&gt;G.M98.T!!!65(*P9W6T=S"(:7ZF=G&amp;U&lt;X)A4X6U!#"!5!!$!!!!!1!#%W6S=G^S)'FO)#BO&lt;S"F=H*P=CE!6%"Q!"Y!!$195(*P9W6T=S"(:7ZF=G&amp;U;7^O,GRW&lt;'FC'6"S&lt;W.F=X-A2W6O:8*B&gt;'^S,GRW9WRB=X-!!"21=G^D:8.T)%&gt;F&lt;G6S982P=C"*&lt;A!!91$Q!!Q!!Q!%!!1!"1!%!!1!"!!%!!9!"!!%!!=$!!"Y!!!*!!!!!!!!!!!!!!!.#Q!!!!!!!!!!!!!!!!!!!!!!!!A!!!!!!!!!!!!!!")!!!U!!!!-!!!!!!!!!!!!!!%!#!!!!!!</Property>

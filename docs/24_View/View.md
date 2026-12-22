@@ -37,6 +37,9 @@ A unit test that checks both requirements is created with the class when the cla
 
 ![view.vi bd](img/view_bd.png)
 
+A view created with **Tools » Triarc » New Triarc Process** gets its own `View.vi`, with this block diagram.
+It works as it is: add controls and indicators to the front panel, and event cases to the event structure.
+
 A typical `View.vi`:
 
 - registers for the broadcasts of its own process with `Register for Broadcast Events.vi`,
