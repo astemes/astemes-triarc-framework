@@ -20,7 +20,7 @@ Where these notes disagree with the code, trust the code.
 | Package | `source/Triarc Framework.vipb` |
 | Error codes | `source/Astemes-Triarc-Framework-errors.txt`, installed to `<user.lib>\errors` |
 | User documentation | `docs/` (MkDocs) |
-| CI | `.github/workflows/ci.yml` (LUnit on push), `release.yml` (build, VIP and docs on tag) |
+| CI | `.github/workflows/ci.yml` (LUnit on push), `release.yml` (build, VIP and docs on tag), `vidiff.yml` (report of changed VIs on pull requests and `main`) |
 
 Related repositories: [Triarc Debugger](https://github.com/Astemes/astemes-triarc-debugger), [examples](https://github.com/Astemes/astemes-triarc-examples), and the add-ons `astemes-triarc-error-handling` and `astemes-triarc-logging`.
 
