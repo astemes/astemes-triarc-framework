@@ -973,6 +973,9 @@ Cast it to the expected class to call its API.</p>
 <p>A good pattern is to wrap <code>Get Process.vi</code> in a VI that hard codes the name of the process and casts the result to the expected class.
 The name and the class are then defined in one place only, which makes them easy to change.</p>
 <p>If the process name refers to the application itself, the application is returned.</p>
+<p>When a process calls <code>Get Process.vi</code> in a loop, get the application once with <code>Get Context.vi</code>, and store <code>Application Out</code> in the class private data for the next call.
+<code>Application Out</code> keeps the processes that have been looked up, so that the next call returns them directly instead of sending a request to the application.
+A process that has been removed from the application or cleared is not returned from there.</p>
 <h2 id="qualified-names">Qualified Names</h2>
 <p>Every process has a qualified name: the names of its owners and its own name, joined with <code>::</code>.
 For example, a process <code>Source</code> in an application <code>Motion</code> that is owned by the top level application <code>Main</code> has the qualified name <code>Main::Motion::Source</code>.</p>

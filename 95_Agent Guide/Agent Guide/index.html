@@ -1258,7 +1258,7 @@ Don't use the data member access VIs that LabVIEW or a general scripting tool cr
 <li>Use <code>Add Process.vi</code> to add a process to an application.</li>
 <li><code>Init.vi</code> sets the name of a process; without a name, the process gets its class name. Initializing twice gives error 9511.</li>
 <li><code>Get Context.vi</code> returns the owning application, which is the direct owner only.</li>
-<li><code>Get Process.vi</code> finds a process by name or by qualified name. A process that is not found gives error 9512.</li>
+<li><code>Get Process.vi</code> finds a process by name or by qualified name. A process that is not found gives error 9512. For repeated calls, get the context once and keep <code>Application Out</code> in the class private data: it keeps the processes already looked up, so that no new request is sent.</li>
 <li>The <strong>qualified name</strong> is the owner chain joined with <code>::</code>, for example <code>Main::Motion::Source</code>. It is also the ini section name of the process.</li>
 <li>The lifecycle follows the owner, recursively. <strong>A process added to an application that is already running is not started automatically.</strong> Starting a process that is already running gives error 9514.</li>
 <li>Error handlers (<code>Set Error Handler.vi</code>) and log handlers (<code>Add Log Handler.vi</code>) set on an application apply to all owned processes, recursively, including processes added later. A process without an error handler passes the error to its context, and so on up the tree.</li>
