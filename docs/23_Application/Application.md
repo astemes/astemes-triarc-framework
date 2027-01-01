@@ -45,6 +45,10 @@ The name and the class are then defined in one place only, which makes them easy
 
 If the process name refers to the application itself, the application is returned.
 
+When a process calls `Get Process.vi` in a loop, get the application once with `Get Context.vi`, and store `Application Out` in the class private data for the next call.
+`Application Out` keeps the processes that have been looked up, so that the next call returns them directly instead of sending a request to the application.
+A process that has been removed from the application or cleared is not returned from there.
+
 ## Qualified Names
 
 Every process has a qualified name: the names of its owners and its own name, joined with `::`.
