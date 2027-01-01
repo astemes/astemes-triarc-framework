@@ -10,6 +10,7 @@
 	<Item Name="SubVIs" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
 		<Item Name="Execution timer.vi" Type="VI" URL="../Execution timer.vi"/>
+		<Item Name="Remaining Timeout.vi" Type="VI" URL="../Remaining Timeout.vi"/>
 	</Item>
 	<Item Name="Dequeue Broadcast Message by Message Cluster.vi" Type="VI" URL="../Dequeue Broadcast Message by Message Cluster.vi"/>
 	<Item Name="Dequeue Broadcast Message by Message Data.vi" Type="VI" URL="../Dequeue Broadcast Message by Message Data.vi"/>
