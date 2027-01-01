@@ -127,7 +127,7 @@ See [Broadcasting](../28_Broadcasting/Broadcasting.md).
 - Use `Add Process.vi` to add a process to an application.
 - `Init.vi` sets the name of a process; without a name, the process gets its class name. Initializing twice gives error 9511.
 - `Get Context.vi` returns the owning application, which is the direct owner only.
-- `Get Process.vi` finds a process by name or by qualified name. A process that is not found gives error 9512.
+- `Get Process.vi` finds a process by name or by qualified name. A process that is not found gives error 9512. For repeated calls, get the context once and keep `Application Out` in the class private data: it keeps the processes already looked up, so that no new request is sent.
 - The **qualified name** is the owner chain joined with `::`, for example `Main::Motion::Source`. It is also the ini section name of the process.
 - The lifecycle follows the owner, recursively. **A process added to an application that is already running is not started automatically.** Starting a process that is already running gives error 9514.
 - Error handlers (`Set Error Handler.vi`) and log handlers (`Add Log Handler.vi`) set on an application apply to all owned processes, recursively, including processes added later. A process without an error handler passes the error to its context, and so on up the tree.
